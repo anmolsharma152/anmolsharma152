@@ -2,9 +2,8 @@
 
 Applied AI, Cloud AI & Systems Engineer. I build production multi-provider LLM pipelines, evaluated retrieval systems, hardened agent sandboxes, and containerized cloud backends in Python, Rust, TypeScript, and SQL. Completed a Minor in Data Science and AI at IIT Mandi (8.44/10).
 
-Co-Founder at **[GTM Cold to Hot](https://gtmcoldtohot.com)**, engineering signal-based B2B outbound and GTM automation pipelines for agencies.
 
-Open to **AI/ML Engineering, Applied AI, Cloud AI, and Backend/Systems** roles.
+Open to **Applied AI, Cloud AI, AI Systems, Forward Deployed Engineering, and Backend/Systems** roles.
 
 ### Flagship Systems
 
@@ -25,4 +24,4 @@ Open to **AI/ML Engineering, Applied AI, Cloud AI, and Backend/Systems** roles.
 
 ---
 
-[Portfolio](https://anmolsharma152.vercel.app) · [GTM Cold to Hot](https://gtmcoldtohot.com) · [Resume PDF](https://anmolsharma152.vercel.app/resume.pdf) · [LinkedIn](https://linkedin.com/in/anmolsharma152) · [X](https://x.com/ozymandias152) · [Email](mailto:anmolsharma152.dev@gmail.com)
+[Portfolio](https://anmolsharma152.vercel.app) · [Resume PDF](https://anmolsharma152.vercel.app/resume.pdf) · [LinkedIn](https://linkedin.com/in/anmolsharma152) · [X](https://x.com/ozymandias152) · [Email](mailto:anmolsharma152.dev@gmail.com)
